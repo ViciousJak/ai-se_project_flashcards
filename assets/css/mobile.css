@@ -4,7 +4,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(325px, 100%), 353px));
   justify-content: center;
-  gap: 18px;
 }
 
 #deck-view .card,
@@ -126,6 +125,10 @@
     display: none;
   }
 
+  #deck-view .deck-view__row {
+    gap: 20px;
+  }
+
   #deck-view .gallery__practice-btn,
   #deck-view .gallery__new-card-btn {
     position: fixed;
@@ -153,7 +156,11 @@
     left: calc(max(20px, 50vw - 170px) + min(170px, 50vw - 26px) + 12px);
   }
 
-  .carousel__grid {
+  #carousel .carousel__title {
+    margin-bottom: 20px;
+  }
+
+  #carousel .carousel__grid {
     display: grid;
     width: min(100%, 353px);
     grid-template-columns: 44px minmax(0, 1fr) 44px;
@@ -193,7 +200,7 @@
   }
 
   .page_location_carousel .footer {
-    position: static;
+    position: fixed;
   }
 
   .footer {
