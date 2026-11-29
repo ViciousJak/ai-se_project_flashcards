@@ -57,26 +57,38 @@ function renderCarouselView(deck) {
     updateArrows();
   }
 
-  flipBtn.addEventListener("click", () => {
-    showingQuestion = !showingQuestion;
-    updateDisplay();
-  }, eventOptions);
-
-  rightBtn.addEventListener("click", () => {
-    if (currentIndex < deck.cards.length - 1) {
-      currentIndex++;
-      showingQuestion = true;
+  flipBtn.addEventListener(
+    "click",
+    () => {
+      showingQuestion = !showingQuestion;
       updateDisplay();
-    }
-  }, eventOptions);
+    },
+    eventOptions,
+  );
 
-  leftBtn.addEventListener("click", () => {
-    if (currentIndex > 0) {
-      currentIndex--;
-      showingQuestion = true;
-      updateDisplay();
-    }
-  }, eventOptions);
+  rightBtn.addEventListener(
+    "click",
+    () => {
+      if (currentIndex < deck.cards.length - 1) {
+        currentIndex++;
+        showingQuestion = true;
+        updateDisplay();
+      }
+    },
+    eventOptions,
+  );
+
+  leftBtn.addEventListener(
+    "click",
+    () => {
+      if (currentIndex > 0) {
+        currentIndex--;
+        showingQuestion = true;
+        updateDisplay();
+      }
+    },
+    eventOptions,
+  );
 
   removeColorClasses(carouselCard);
   const colorName = hexToString(deck.color);
