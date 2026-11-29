@@ -37,6 +37,11 @@ each of which can be viewed in a carousel.
 
 - Check out [this site](https://viciousjak.github.io/ai-se_project_flashcards/) on GitHub Pages.
 
+## Projact Pitch Video
+
+Check out [this video](https://drive.google.com/file/d/15mQD4JBf7GPHMeOMtnmYwij5QlGisk49/view?usp=drive_link), where I describe my
+project and some challenges I faced while building it.
+
 ## Run webpage (locally)
 
 1. Download and unzip this repository, or clone with Git.
