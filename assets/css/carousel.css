@@ -95,10 +95,6 @@
   justify-self: center;
 }
 
-.carousel__card_color {
-  background-color: #e8e9ec8e;
-}
-
 .carousel__card_color_blue {
   background-color: #91a8f9;
 }
@@ -127,13 +123,13 @@
   background-color: #fff;
 }
 
-.carousel__shadow {
+.carousel--shadow {
   box-shadow:
     0px 8px 24px 4px #00000040,
     -1px 2px 2px 0px #ffffffb2 inset,
     1px -1px 2px 0px #00000040 inset;
 }
 
-.carousel__btn__shadow {
+.carousel__btn--shadow {
   box-shadow: 0px 1px 4px 0px #00000026;
 }

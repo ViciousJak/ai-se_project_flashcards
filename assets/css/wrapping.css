@@ -1,9 +1,9 @@
-.wrapping__row {
+.wrapping {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-.wrapping__row__display-contents {
+.gallery__list_display-contents {
   display: contents;
 }

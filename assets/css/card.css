@@ -98,18 +98,18 @@
   z-index: 1;
 }
 
-.delete__image {
+.card__delete--image {
   width: 24px;
   height: 24px;
   border-radius: 12px;
   display: block;
 }
 
-.deck-view__row {
+.gallery__row {
   row-gap: 18px;
 }
 
-.deck-view__header {
+.gallery__header {
   flex: 1 0 100%;
   display: flex;
   justify-content: space-between;
@@ -151,7 +151,7 @@
   cursor: default;
 }
 
-.card__shadow {
+.card--shadow {
   box-shadow:
     0px 2px 8px 0px #0000001a,
     -1px 2px 2px 0px #ffffffb2 inset,

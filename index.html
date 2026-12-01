@@ -48,9 +48,9 @@
         >
           My Decks
         </h2>
-        <div class="wrapping__row deck-view__row">
+        <div class="wrapping gallery__row">
           <template id="deck-template">
-            <li class="card card__shadow">
+            <li class="card card--shadow">
               <a class="card__link" href="#"></a>
               <h3 class="card__title"></h3>
               <div class="card__wrapper">
@@ -66,8 +66,8 @@
               </div>
             </li>
           </template>
-          <ul class="wrapping__row__display-contents deck-view__list">
-            <li class="newdeck newdeck__title">+New Deck</li>
+          <ul class="gallery__list gallery__list_display-contents">
+            <li class="newdeck">+New Deck</li>
           </ul>
         </div>
       </section>
@@ -77,8 +77,8 @@
         aria-labelledby="deck-title"
         hidden
       >
-        <div class="wrapping__row deck-view__row">
-          <div class="gallery__header deck-view__header">
+        <div class="wrapping gallery__row">
+          <div class="gallery__header">
             <h2 id="deck-title" class="gallery__title"></h2>
             <button
               type="button"
@@ -87,7 +87,7 @@
               Practice
             </button>
           </div>
-          <ul class="gallery__list wrapping__row__display-contents"></ul>
+          <ul class="gallery__list gallery__list_display-contents"></ul>
           <button
             type="button"
             class="gallery__new-card-btn gallery__new-card-btn_location_deck-view"
@@ -97,7 +97,7 @@
         </div>
       </section>
       <template id="card-template">
-        <li class="card card__shadow">
+        <li class="card card--shadow">
           <h3 class="card__title"></h3>
           <div class="card__wrapper">
             <button
@@ -125,7 +125,7 @@
             disabled
             type="button"
             aria-label="Go to previous card in deck"
-            class="carousel__btn carousel__btn_left carousel__btn_left_disabled carousel__btn__shadow"
+            class="carousel__btn carousel__btn_left carousel__btn_left_disabled carousel__btn--shadow"
           >
             <img
               src="assets/images/left.svg"
@@ -133,13 +133,13 @@
               class="carousel__btn_left"
             />
           </button>
-          <div class="carousel__card carousel__shadow">
+          <div class="carousel__card carousel--shadow">
             <span class="carousel__card-text"></span>
           </div>
           <button
             type="button"
             aria-label="Go to next card in deck"
-            class="carousel__btn carousel__btn_right carousel__btn_right_disabled carousel__btn__shadow"
+            class="carousel__btn carousel__btn_right carousel__btn_right_disabled carousel__btn--shadow"
           >
             <img
               src="assets/images/right.svg"
@@ -150,11 +150,11 @@
           <button
             type="button"
             aria-label="Flip card"
-            class="carousel__btn carousel__btn_flip carousel__btn__shadow"
+            class="carousel__btn carousel__btn_flip carousel__btn--shadow"
           >
             <img
               src="assets/images/flip.svg"
-              alt=""
+              alt="flip button"
               class="carousel__btn_flip"
             />
           </button>

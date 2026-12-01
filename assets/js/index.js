@@ -9,7 +9,7 @@ const carouselView = document.querySelector("#carousel");
 const notFoundView = document.querySelector("#not-found");
 
 const deckTemplate = document.querySelector("#deck-template");
-const deckList = galleryView.querySelector(".deck-view__list");
+const deckList = galleryView.querySelector(".gallery__list");
 const practiceButton = deckView.querySelector(".gallery__practice");
 
 const page = document.querySelector(".page");

@@ -1,6 +1,6 @@
 /**/
-#deck-view .deck-view__row,
-#home .deck-view__row {
+#deck-view .gallery__row,
+#home .gallery__row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(325px, 100%), 353px));
   justify-content: center;
@@ -14,7 +14,7 @@
   height: auto;
 }
 
-#deck-view .deck-view__header {
+#deck-view .gallery__header {
   grid-column: 1 / -1;
 }
 
@@ -71,7 +71,7 @@
     justify-content: flex-end;
   }
 
-  .wrapping__row {
+  .wrapping {
     padding-left: 0;
     display: grid;
     grid-template-columns: 1fr;
@@ -124,7 +124,7 @@
     display: none;
   }
 
-  #deck-view .deck-view__row {
+  #deck-view .gallery__row {
     gap: 20px;
   }
 
