@@ -42,7 +42,10 @@
         aria-labelledby="deck-view-title"
         data-view="deck-view"
       >
-        <h2 id="deck-view-title" class="gallery__title deck-view__title">
+        <h2
+          id="deck-view-title"
+          class="gallery__title gallery__title_location_deck-view"
+        >
           My Decks
         </h2>
         <div class="wrapping__row deck-view__row">
@@ -117,7 +120,7 @@
       <!-- end of deck template -->
       <section id="carousel" class="carousel" hidden>
         <h2 class="carousel__title"></h2>
-        <div class="carousel__grid" card>
+        <div class="carousel__grid">
           <button
             disabled
             type="button"
@@ -126,7 +129,7 @@
           >
             <img
               src="assets/images/left.svg"
-              alt=""
+              alt="previous button"
               class="carousel__btn_left"
             />
           </button>
@@ -140,7 +143,7 @@
           >
             <img
               src="assets/images/right.svg"
-              alt=""
+              alt="next button"
               class="carousel__btn_right"
             />
           </button>

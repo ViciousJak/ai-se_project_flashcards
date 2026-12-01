@@ -82,9 +82,8 @@
     margin: 0 0 20px;
   }
 
-  #deck-view-title {
-    padding-left: 0;
-    justify-content: center;
+  .gallery__title_location_deck-view {
+    text-align: left;
   }
 
   #home .newdeck {
