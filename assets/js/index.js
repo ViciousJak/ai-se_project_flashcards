@@ -7,19 +7,33 @@ const galleryView = document.querySelector("#home");
 const deckView = document.querySelector("#deck-view");
 const carouselView = document.querySelector("#carousel");
 const notFoundView = document.querySelector("#not-found");
+const newDeckView = document.querySelector("#new-deck-view");
 
 const deckTemplate = document.querySelector("#deck-template");
 const deckList = galleryView.querySelector(".gallery__list");
 const practiceButton = deckView.querySelector(".gallery__practice");
+const newDeckBtn = galleryView.querySelector(".gallery__new-card-btn");
+
+const newDeckForm = document.querySelector("#new-deck-form");
+const cardsJsonInput = document.querySelector("#cards-json");
+const submitButton = newDeckForm.querySelector(".submission__btn");
 
 const page = document.querySelector(".page");
 
 let currentDeck = null;
 
+cardsJsonInput.addEventListener("input", () => {
+  submitButton.disabled = cardsJsonInput.value.trim() === "";
+});
+
 practiceButton.addEventListener("click", () => {
   if (currentDeck && currentDeck.cards.length > 0) {
     window.location.hash = `#carousel/${currentDeck.id}`;
   }
+});
+
+newDeckBtn.addEventListener("click", () => {
+  window.location.hash = `#new-deck-view`;
 });
 
 function createDeckEl(item) {
@@ -82,6 +96,11 @@ function router() {
     }
   }
 
+  if (hash === "#new-deck-view") {
+    showView(newDeckView);
+    return;
+  }
+
   showView(notFoundView);
 }
 
@@ -99,9 +118,11 @@ function updateDeckCounts() {
 }
 
 function showView(viewToShow) {
-  [galleryView, deckView, carouselView, notFoundView].forEach((view) => {
-    view.hidden = view !== viewToShow;
-  });
+  [galleryView, deckView, carouselView, notFoundView, newDeckView].forEach(
+    (view) => {
+      view.hidden = view !== viewToShow;
+    },
+  );
   page.classList.toggle(
     "page_no-mobile-bar",
     viewToShow === carouselView || viewToShow === notFoundView,

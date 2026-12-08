@@ -8,7 +8,7 @@
 
 #deck-view .card,
 #home .card,
-#home .newdeck {
+#home .gallery__new-card-btn {
   width: 100%;
   aspect-ratio: 353 / 205;
   height: auto;
@@ -65,7 +65,7 @@
 
   .nav__links {
     padding: 4px 6px 4px 6px;
-    gap: 10px;
+    gap: 26px;
     margin: 0;
     width: auto;
     justify-content: flex-end;
@@ -86,7 +86,8 @@
     text-align: left;
   }
 
-  #home .newdeck {
+  #home .gallery__new-card-btn,
+  #new-deck-view .submission__btn {
     position: fixed;
     padding: 12px 20px 12px 20px;
     bottom: 68px;
@@ -104,8 +105,11 @@
     left: 0;
     right: 0;
     margin: 0 auto;
-    opacity: 1;
     z-index: 2;
+  }
+
+  #home .gallery__new-card-btn {
+    opacity: 1;
   }
 
   .page::after {
@@ -196,6 +200,31 @@
     aspect-ratio: 353 / 420;
     max-height: calc(100dvh - 300px);
     margin: 0;
+  }
+
+  #new-deck-view {
+    width: min(100%, 476px);
+  }
+
+  #new-deck-view .new-deck-view__json-input {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0%;
+    height: 432px;
+  }
+
+  #new-deck-view .new-deck-view__json-label {
+    font-size: 18px;
+  }
+
+  .new-deck-view__title {
+    font-size: 32px;
+    margin-top: 32px;
+  }
+
+  .new-deck-view__legend {
+    font-size: 18px;
   }
 
   .page_location_carousel .footer {
